@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>실습 2</title>
+</head>
+<body>
+    <h1 id="title">스타일 변경 예제</h1>
+    <button id="styleButton">스타일 바꾸기</button>
+
+    <script>
+        
+        let title = document.getElementById("title"); 
+        let button = document.getElementById("styleButton"); 
+
+        button.onclick = function () { 
+            
+            title.style.color = "white"; // 글자색: 흰색 
+            title.style.backgroundColor = "blue"; // 배경색: 파란색 
+            title.style.padding = "10px"; // 안쪽 여백: 10px 
+        };
+    </script>
+</body>
+</html>
